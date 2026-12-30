@@ -38,7 +38,8 @@ local SetDrawOrigin = SetDrawOrigin
 local DrawSprite = DrawSprite
 local ClearDrawOrigin = ClearDrawOrigin
 local colour = vector(155, 155, 155, 175)
-local hover = vector(98, 135, 236, 255)
+local defaultHover = vector(98, 135, 236, 255)
+local hover = defaultHover
 local currentZones = {}
 local previousZones = {}
 local drawZones = {}
@@ -118,6 +119,14 @@ function utils.drawZoneSprites(dict, texture)
     end
 
     ClearDrawOrigin()
+end
+
+---Colour of the zones the player is looking at. Leave the arguments out for the default.
+---@param r number?
+---@param g number?
+---@param b number?
+function utils.setHoverColour(r, g, b)
+    hover = r and vector(r, g, b, 255) or defaultHover
 end
 
 function utils.hasExport(export)

@@ -1,3 +1,4 @@
+local theme = require 'client.theme'
 local state = {}
 
 local isActive = false
@@ -12,7 +13,8 @@ function state.setActive(value)
     isActive = value
 
     if value then
-        SendNuiMessage('{"event": "visible", "state": true}')
+        -- With the theme, because the page may not have been loaded yet when it was last sent.
+        SendNuiMessage(json.encode({ event = 'visible', state = true, theme = theme.get() }))
     end
 end
 

@@ -13,7 +13,7 @@ repository 'https://github.com/overextended/ox_target'
 description ''
 
 -- Manifest
-ui_page 'web/index.html'
+ui_page 'web/build/index.html'
 
 shared_scripts {
     '@ox_lib/init.lua',
@@ -28,11 +28,15 @@ server_scripts {
 }
 
 files {
-    'web/**',
+    'web/build/index.html',
+    'web/build/assets/*.js',
+    'web/build/assets/*.css',
+    'web/build/assets/*.woff2',
     'locales/*.json',
     'client/api.lua',
     'client/utils.lua',
     'client/state.lua',
+    'client/theme.lua',
     'client/debug.lua',
     'client/defaults.lua',
     'client/framework/nd.lua',
