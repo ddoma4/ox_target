@@ -14,8 +14,6 @@
 }
 
 :root {
-  --ox-blur: 0px;
-  --ox-opacity: 100%;
   --ox-duration: 180ms;
 }
 
@@ -42,12 +40,11 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Floating panel: the same look as the ox_lib interface, and follows its blur setting. */
+/* Floating panel: the same look as the ox_lib interface. */
 @utility ox-panel {
-  background-color: color-mix(in oklab, var(--overlay) var(--ox-opacity), transparent);
+  background-color: var(--overlay);
   color: var(--overlay-foreground);
   box-shadow: var(--overlay-shadow);
-  backdrop-filter: blur(var(--ox-blur));
 }
 
 .ox-options {

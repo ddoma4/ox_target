@@ -1,4 +1,4 @@
-// Sample data for `bun start`: ?view=idle, menu or many, with ?mode=light, ?accent=teal and ?blur=12.
+// Sample data for `bun start`: ?view=idle, menu or many, with ?mode=light and ?accent=teal.
 import type { NuiMessage, TargetOption } from '../nui';
 
 const params = new URLSearchParams(location.search);
@@ -20,7 +20,6 @@ setTimeout(() => {
     theme: {
       mode: params.get('mode') === 'light' ? 'light' : 'dark',
       accent: params.get('accent') ?? undefined,
-      blur: Number(params.get('blur') ?? 0),
     },
   });
 

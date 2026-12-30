@@ -7,7 +7,7 @@ This is a modified version of [overextended/ox_target](https://github.com/overex
 ## What's different
 
 - **New interface.** The options sit in one rounded panel beside the eye, built with HeroUI and Tailwind CSS. Long lists scroll.
-- **Shared theme.** Light or dark mode, accent colour, rounding, blur and animation speed come from the theme the player saved in [ddoma4/ox_lib](https://github.com/ddoma4/ox_lib).
+- **Shared theme.** Light or dark mode, accent colour, rounding and animation speed come from the theme the player saved in [ddoma4/ox_lib](https://github.com/ddoma4/ox_lib).
 - **Matching zone dots.** The dot on a zone the player is looking at takes their accent colour, if they picked a custom one.
 - **Nothing loaded from the internet.** Font Awesome Free and the fonts are bundled.
 
@@ -64,7 +64,7 @@ bun install
 bun run build
 ```
 
-The Lua code needs no building. `bun start` opens the interface in a browser with sample data. Add `?view=menu`, `?view=many` or `?view=idle` to the address for other states, and `mode=light`, `accent=teal` or `blur=12` for other themes. `bun run format` formats the code.
+The Lua code needs no building. `bun start` opens the interface in a browser with sample data. Add `?view=menu`, `?view=many` or `?view=idle` to the address for other states, and `mode=light` or `accent=teal` for other themes. `bun run format` formats the code.
 
 ## Licence
 

@@ -2,7 +2,6 @@ export interface Theme {
   mode?: 'dark' | 'light';
   accent?: string;
   radius?: number;
-  blur?: number;
   speed?: number;
 }
 
@@ -36,7 +35,7 @@ const contrastText = (hex: string) => {
 };
 
 /** Applies the player's ox_lib theme, so that both interfaces look the same. */
-export const applyTheme = ({ mode = 'dark', accent, radius = 8, blur = 0, speed = 1 }: Theme = {}) => {
+export const applyTheme = ({ mode = 'dark', accent, radius = 8, speed = 1 }: Theme = {}) => {
   const duration = speed > 0 ? Math.round(180 / speed) : 0;
 
   const root = document.documentElement;
@@ -48,8 +47,6 @@ export const applyTheme = ({ mode = 'dark', accent, radius = 8, blur = 0, speed 
   root.style.setProperty('--accent', hex);
   root.style.setProperty('--accent-foreground', contrastText(hex));
   root.style.setProperty('--radius', `${radius / 16}rem`);
-  root.style.setProperty('--ox-blur', `${blur}px`);
-  root.style.setProperty('--ox-opacity', blur > 0 ? '72%' : '100%');
   root.style.setProperty('--ox-duration', `${duration}ms`);
   root.style.setProperty('--default-transition-duration', `${speed > 0 ? 150 / speed : 0}ms`);
 };
