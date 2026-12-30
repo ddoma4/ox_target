@@ -16,20 +16,14 @@ How options are registered, found and run is unchanged. Scripts made for the ori
 ## Requirements
 
 - [ddoma4/ox_lib](https://github.com/ddoma4/ox_lib). The original ox_lib (3.30.0 or newer) also works, but then players can't choose a theme.
-- [Bun](https://bun.sh), to build the interface
 
 ## Installation
 
-The built interface isn't stored in this repository, so build it once after downloading, and again after each update:
+1. Download the zip from the [latest release](https://github.com/ddoma4/ox_target/releases/latest). It's ready to use, with nothing to build.
+2. Unzip it into your server's `resources` folder.
+3. Add the lines below to `server.cfg`.
 
-```sh
-git clone https://github.com/ddoma4/ox_target.git
-cd ox_target/web
-bun install
-bun run build
-```
-
-The resource folder must be named `ox_target`. Then add this to `server.cfg`:
+The resource folder must be named `ox_target`.
 
 ```cfg
 ensure ox_lib
@@ -59,14 +53,18 @@ Put these above `ensure ox_target`.
 
 Icons can be Font Awesome classes such as `fa-solid fa-car`, or just a name such as `car`. Icons from Font Awesome Pro aren't included.
 
-## Working on the interface
+## Building from source
+
+The built interface isn't stored in this repository. You need [Bun](https://bun.sh) to build it:
 
 ```sh
-cd web
-bun start
+git clone https://github.com/ddoma4/ox_target.git
+cd ox_target/web
+bun install
+bun run build
 ```
 
-This opens the interface in a browser with sample data. Add `?view=menu`, `?view=many` or `?view=idle` to the address for other states, and `mode=light`, `accent=teal` or `blur=12` for other themes. `bun run build` checks the types and builds it, and `bun run format` formats the code.
+The Lua code needs no building. `bun start` opens the interface in a browser with sample data. Add `?view=menu`, `?view=many` or `?view=idle` to the address for other states, and `mode=light`, `accent=teal` or `blur=12` for other themes. `bun run format` formats the code.
 
 ## Licence
 
