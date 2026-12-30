@@ -4,6 +4,10 @@ A "third-eye" for FiveM: players look at people, vehicles, objects or places and
 
 This is a modified version of [overextended/ox_target](https://github.com/overextended/ox_target) 1.18.1. It isn't affiliated with or supported by Overextended, so please report problems with this version here and not to them.
 
+## Screenshots
+
+![Options of a vehicle](.github/screenshots/options.jpg)
+
 ## What's different
 
 - **New interface.** The options sit in one rounded panel beside the eye, built with HeroUI and Tailwind CSS. Long lists scroll.
